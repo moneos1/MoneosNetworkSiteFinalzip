@@ -1,0 +1,1 @@
+// App JS global pour Moneos (à compléter)
